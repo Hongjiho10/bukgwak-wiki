@@ -25,7 +25,7 @@ npm run dev
 
 ### 지정 편집자의 게시 권한 설정
 
-현재는 GitHub 저장소와 지정 편집자 계정이 정해지지 않아 게시 권한을 부여하지 않았습니다. 저장소를 만든 뒤 소유자가 지정 편집자의 GitHub 사용자명을 확인해 저장소 **Settings → Collaborators → Add people**에서 [초대](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)합니다. 다른 사람에게는 쓰기 권한을 주지 마세요. 편집자는 `/editor`에서 받은 ZIP을 압축 해제해 폴더 구조대로 프로젝트에 복사하고, `npm run build` 확인 후 GitHub에 변경 사항을 올립니다. `main`에 반영되면 배포 워크플로가 QR과 사이트를 다시 만듭니다. 필요하면 `main` 브랜치에 [PR 승인 규칙](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)을 추가해 검토 후 게시하도록 설정할 수 있습니다.
+현재 공개 저장소는 [Hongjiho10/bukgwak-wiki](https://github.com/Hongjiho10/bukgwak-wiki)입니다. 지정 편집자 계정이 정해지면 소유자가 저장소 **Settings → Collaborators → Add people**에서 [초대](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/repository-access-and-collaboration/inviting-collaborators-to-a-personal-repository)합니다. 다른 사람에게는 쓰기 권한을 주지 마세요. 편집자는 `/editor`에서 받은 ZIP을 압축 해제해 폴더 구조대로 프로젝트에 복사하고, `npm run build` 확인 후 GitHub에 변경 사항을 올립니다. `main`에 반영되면 배포 워크플로가 QR과 사이트를 다시 만듭니다. 필요하면 `main` 브랜치에 [PR 승인 규칙](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)을 추가해 검토 후 게시하도록 설정할 수 있습니다.
 
 ```json
 {
@@ -52,7 +52,7 @@ npm run dev
 }
 ```
 
-필수 항목은 `slug`, `name`, `scientificName`, `classification`의 목·과·속·종, `habitat`, `campusLocation`, 1~3개의 `highlights`입니다. `romanized`, `englishName`, `otherNames`(`[{"lang":"일본어","value":"..."}]`), `thumbnail`, `images`, `sections`는 선택 항목입니다. 사진을 JSON에 적었다면 해당 파일이 실제로 있어야 합니다. 갤러리 사진에는 `caption`을 꼭 적으세요. 섹션의 표시 이름을 바꾸고 싶으면 `title`을 추가할 수 있습니다.
+필수 항목은 `slug`, `name`, `scientificName`, `classification`의 목·과·속·종, `habitat`, `campusLocation`, 1~3개의 `highlights`입니다. `romanized`, `englishName`, `otherNames`(`[{"lang":"일본어","value":"..."}]`), `thumbnail`, `thumbnailCaption`, `images`, `sections`는 선택 항목입니다. `thumbnailCaption`은 대표 사진 아래에 표시할 출처·설명입니다. 사진을 JSON에 적었다면 해당 파일이 실제로 있어야 합니다. 갤러리 사진에는 `caption`을 꼭 적으세요. 섹션의 표시 이름을 바꾸고 싶으면 `title`을 추가할 수 있습니다.
 
 섹션 키는 `history`, `theory`, `components`, `morphology`, `landrace`, `scientificUse`, `folklore`입니다. 화면은 `lib/schema.ts`에 정의된 순서로 표시합니다. 새 섹션 종류를 추가할 때만 코드를 수정해야 합니다.
 
@@ -72,7 +72,18 @@ npm run qr
 
 ## GitHub Pages 배포
 
-1. GitHub 저장소를 만들고 코드를 `main` 브랜치에 올립니다.
+현재 배포 주소는 <https://hongjiho10.github.io/bukgwak-wiki/>입니다. 공개 저장소에서는 프로젝트가 `bukgwak-plant-atlas-source/` 아래에 있고, `.github/workflows/main.yml`이 이 폴더를 빌드합니다. 아래 단계는 새 저장소로 옮길 때 참고할 수 있습니다.
+
+1. GitHub에서 **공개 저장소**를 새로 만듭니다. 저장소 이름은 예를 들어 `bukgwak-plants`로 하고, GitHub의 초기 README·`.gitignore` 생성 옵션은 선택하지 않습니다. 이 프로젝트 폴더에서 아래 명령으로 코드를 `main` 브랜치에 올립니다. `<사용자명>`과 `<저장소명>`은 실제 값으로 바꿉니다.
+
+   ```bash
+   git init -b main
+   git add .
+   git commit -m "Initial plant atlas"
+   git remote add origin https://github.com/<사용자명>/<저장소명>.git
+   git push -u origin main
+   ```
+
 2. 저장소 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 설정합니다.
 3. `main`에 push하면 `.github/workflows/deploy.yml`이 저장소 주소를 계산하고, QR 생성·정적 빌드 후 `out/`을 배포합니다. 사용자 지정 도메인이라면 저장소 **Settings → Secrets and variables → Actions → Variables**에 `SITE_URL`을 정확한 공개 주소로 넣습니다.
 4. **Actions**의 배포 완료와 실제 식물 주소를 확인합니다. QR에 쓴 주소와 일치해야 합니다.
@@ -81,7 +92,9 @@ GitHub Pages가 아닌 로컬 빌드에서는 `SITE_URL`이 없으면 메타데�
 
 ## 자료와 인수인계 메모
 
-- 현재 뜰보리수 분류·특징은 제공된 팻말 시안에서 옮겼습니다. 은행나무는 예시 종이며 분류·형태는 [Kew Science](https://powo.science.kew.org/taxon/262125-1)와 [Harvard Arnold Arboretum](https://arboretum.harvard.edu/plant-bios/ginkgo/)을 참고했습니다.
-- **두 식물의 교내 위치와 원본 사진은 아직 제공되지 않았습니다.** `campusLocation`을 현장 조사 결과로 바꾸고, 사용 권한을 확인한 사진을 추가하세요. 자료가 없는 동안 공통 플레이스홀더가 표시됩니다.
+- 뜰보리수를 포함한 10종은 제공된 10쪽짜리 팻말 PDF에서 옮겼고, 각 페이지에 포함된 참고 사진을 추출했습니다. 분류·학명은 해당 식물 JSON의 출처에 적힌 [Kew Science](https://powo.science.kew.org/) 등과 대조했습니다. 은행나무는 기존 예시 종입니다.
+- **10종의 교내 위치와 사진 원촬영자·사용 권한은 PDF에 명시되지 않았습니다.** `campusLocation`을 현장 조사 결과로 바꾸고, 사진의 촬영자 및 게시 허락을 확인하세요. 대표 사진 아래에도 참고 사진임을 표시했습니다.
+- 벚나무 팻말에는 자작나무 특징 설명이 반복되어 있어 사이트에는 옮기지 않았습니다. 홍단풍·회양목·자작나무는 팻말의 학명 표기와 현재 분류 간 차이를 각 상세 페이지의 학설 카드에 설명했습니다.
+- 현재 공개 저장소는 사이트 파일이 `bukgwak-plant-atlas-source/` 아래에 있습니다. GitHub 웹 화면에서 새 식물을 직접 올릴 때는 그 폴더 안의 `content/plants/`와 `public/images/plants/`에 추가하세요.
 - 학교 로고 원본과 참여 학생 명단도 제공받으면 `app/layout.tsx`의 임시 표기와 `app/about/page.tsx`를 교체하세요.
 - 새 와이어프레임 PDF와 팻말 원본은 `docs/`에 보관하세요. 식물 설명에는 출처를, 외부 사진에는 촬영자·라이선스를 남기세요.

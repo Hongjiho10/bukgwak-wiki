@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "npm run prepare-images && next dev",
-    "build": "npm run prepare-images && next build",
+    "build": "npm run prepare-images && next build --webpack",
     "typecheck": "tsc --noEmit",
     "qr": "node --env-file-if-exists=.env.local --import tsx scripts/generate-qr.ts",
     "prepare-images": "node --import tsx scripts/optimize-images.ts"

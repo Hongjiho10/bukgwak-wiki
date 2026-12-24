@@ -1,0 +1,55 @@
+{
+  "slug": "hoe-yang-mok",
+  "name": "회양목",
+  "romanized": "hoe-yang-mok",
+  "scientificName": "Buxus sinica var. insularis (Nakai) M.Cheng",
+  "englishName": "Korean boxwood",
+  "classification": {
+    "order": "회양목목 (Buxales)",
+    "family": "회양목과 (Buxaceae)",
+    "genus": "회양목속 (Buxus)",
+    "species": "회양목 (B. sinica var. insularis)"
+  },
+  "otherNames": [
+    {
+      "lang": "옛 학명",
+      "value": "Buxus koreana (Nakai ex Rehder) Nakai"
+    },
+    {
+      "lang": "별명",
+      "value": "도장나무"
+    }
+  ],
+  "habitat": "한국과 일본의 온대 지역에 분포합니다.",
+  "campusLocation": "교내 위치 확인 필요",
+  "thumbnail": "cover.webp",
+  "thumbnailCaption": "제공된 팻말 시안의 참고 사진 · 촬영 장소 및 원촬영자 미확인",
+  "images": [],
+  "highlights": [
+    "잎은 작고 두꺼운 타원형이며 서로 마주 달립니다.",
+    "가지가 촘촘히 갈라지는 상록관목으로 산울타리나 조경에 이용됩니다.",
+    "생장이 느리고 목재가 치밀해 도장·목판·빗 재료로 쓰였습니다."
+  ],
+  "sections": {
+    "morphology": {
+      "body": "잎은 작고 두꺼운 타원형으로 광택이 있으며 마주나기로 달립니다. 가지가 촘촘히 갈라져 다듬기 쉬운 상록관목입니다. 팻말 시안은 잎 끝이 약간 오목한 점과 느린 생장 속도를 특징으로 소개합니다.",
+      "sources": [
+        "경기북과학고등학교 22기 프로젝트 봉사활동, 「프봉의 사본」, 5쪽",
+        "https://powo.science.kew.org/taxon/875042-1"
+      ]
+    },
+    "history": {
+      "body": "목재가 치밀하고 단단하여 예부터 도장, 목판, 빗의 재료로 쓰였습니다. 이 때문에 도장나무라는 별명도 있습니다.",
+      "sources": [
+        "경기북과학고등학교 22기 프로젝트 봉사활동, 「프봉의 사본」, 5쪽"
+      ]
+    },
+    "theory": {
+      "body": "팻말의 *Buxus koreana*는 Kew에서 *Buxus sinica* var. *insularis*의 동의어로 처리합니다. 이 도감에는 현재 수용된 학명을 사용했습니다.",
+      "sources": [
+        "https://powo.science.kew.org/taxon/875042-1",
+        "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50958293-1"
+      ]
+    }
+  }
+}

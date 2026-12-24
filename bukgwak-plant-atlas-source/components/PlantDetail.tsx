@@ -20,6 +20,7 @@ export function PlantDetail({ plant, previous, next }: { plant: Plant; previous?
             <div className="relative aspect-[4/3] bg-sky">
               <Image src={plantImagePath(plant, plant.thumbnail)} alt={plant.thumbnail ? `${plant.name} 대표 사진` : `${plant.name} 사진 준비 중`} fill priority sizes="(max-width: 1023px) 100vw, 45vw" className="object-cover" />
             </div>
+            {plant.thumbnailCaption && <p className="border-b border-slate-200 px-6 py-3 text-sm leading-6 text-muted sm:px-8">{plant.thumbnailCaption}</p>}
             <div className="p-6 sm:p-8">
               <p className="mb-2 text-sm font-bold text-burgundy">교내 식물 기록</p>
               <h1 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{plant.name}</h1>

@@ -8,7 +8,7 @@ async function main() {
   for (const plant of getPlants()) {
     const files = new Set([plant.thumbnail, ...plant.images.map(({ file }) => file)].filter((file): file is string => !!file));
     for (const file of files) {
-      if (file.toLowerCase().endsWith('.svg')) continue;
+      if (file.toLowerCase().endsWith('.svg') || file.toLowerCase().endsWith('.webp')) continue;
       const original = path.join(process.cwd(), 'public', 'images', 'plants', plant.slug, file);
       const targetDir = path.join(process.cwd(), 'public', 'images', 'optimized', plant.slug);
       const target = path.join(targetDir, `${file}.webp`);

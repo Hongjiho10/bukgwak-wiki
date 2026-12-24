@@ -37,6 +37,7 @@ export const plantSchema = z.object({
   habitat: nonempty,
   campusLocation: nonempty,
   thumbnail: fileName.optional(),
+  thumbnailCaption: nonempty.optional(),
   images: z.array(z.object({ file: fileName, caption: nonempty }).strict()).default([]),
   highlights: z.array(nonempty).min(1).max(3),
   sections: z.object(Object.fromEntries(sectionKeys.map((key) => [key, section.optional()])) as Record<keyof typeof sectionDefinitions, z.ZodOptional<typeof section>>).strict().default({}),
