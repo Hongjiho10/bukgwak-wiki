@@ -1,0 +1,32 @@
+{
+  "slug": "eunhaeng-namu",
+  "name": "은행나무",
+  "romanized": "eunhaeng-namu",
+  "scientificName": "Ginkgo biloba L.",
+  "englishName": "Ginkgo / Maidenhair tree",
+  "classification": {
+    "order": "은행나무목 (Ginkgoales)",
+    "family": "은행나무과 (Ginkgoaceae)",
+    "genus": "은행나무속 (Ginkgo)",
+    "species": "은행나무 (G. biloba)"
+  },
+  "otherNames": [],
+  "habitat": "중국이 원산지인 온대성 나무로, 한국에도 도입되어 널리 식재됩니다.",
+  "campusLocation": "교내 위치 확인 후 입력",
+  "images": [],
+  "highlights": [
+    "부채꼴 잎은 가운데가 갈라지기도 하며, 가을에는 노랗게 물듭니다.",
+    "암나무와 수나무가 따로 있으며 암나무에는 씨가 생깁니다.",
+    "은행나무속에서 오늘날까지 살아남은 유일한 종입니다."
+  ],
+  "sections": {
+    "history": {
+      "body": "은행나무는 오랜 지질 시대부터 이어진 계통의 현존 종입니다. 현재 은행나무속에서 살아 있는 종은 *Ginkgo biloba* 한 종입니다.",
+      "sources": ["https://powo.science.kew.org/taxon/262125-1", "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262125-1/general-information"]
+    },
+    "morphology": {
+      "body": "잎은 부채꼴이며 끝이 둘로 갈라질 수 있습니다. 가을에 잎이 노랗게 변합니다. 암수딴그루로, 수나무는 꽃가루를 만들고 암나무에는 씨가 생깁니다. 은행나무의 씨는 열매처럼 보이지만 식물학적으로 열매가 아닙니다.",
+      "sources": ["https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262125-1/general-information", "https://arboretum.harvard.edu/plant-bios/ginkgo/"]
+    }
+  }
+}

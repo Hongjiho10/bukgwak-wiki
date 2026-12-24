@@ -1,0 +1,28 @@
+{
+  "slug": "ddeul-bori-su",
+  "name": "뜰보리수",
+  "romanized": "ddeul-bori-su",
+  "scientificName": "Elaeagnus multiflora Thunb.",
+  "englishName": "Cherry silverberry / Goumi",
+  "classification": {
+    "order": "보리수나무목",
+    "family": "보리수나무과 (Elaeagnaceae)",
+    "genus": "보리수나무속 (Elaeagnus)",
+    "species": "뜰보리수 (E. multiflora)"
+  },
+  "otherNames": [],
+  "habitat": "일본 등 동아시아 지역에서 자라며, 정원수·생울타리로 흔히 심습니다.",
+  "campusLocation": "교내 위치 확인 후 입력",
+  "images": [],
+  "highlights": [
+    "잎·어린 가지·열매 표면 전체가 은백색, 갈색의 별모양 인모로 덮여 있음.",
+    "열매가 긴 타원형이고 가늘고 긴 자루(과병)에 매달려 늘어짐. 6~7월에 붉게 익고 신맛과 단맛이 같이 남.",
+    "뿌리에 방선균(Frankia)이 공생해 질소를 고정하기 때문에 척박한 땅에서도 잘 자라고, 정원수·생울타리로 흔히 심음."
+  ],
+  "sections": {
+    "morphology": {
+      "body": "잎·어린 가지·열매 표면 전체가 은백색, 갈색의 별모양 인모로 덮여 있습니다. 열매는 긴 타원형이고 가늘고 긴 자루(과병)에 매달려 늘어집니다. 6~7월에 붉게 익으며 신맛과 단맛이 함께 납니다. 뿌리에 방선균 *Frankia*가 공생하여 질소를 고정하기 때문에 척박한 땅에서도 잘 자랍니다.",
+      "sources": ["경기북과학고등학교 22기 프로젝트 봉사활동 뜰보리수 팻말 시안"]
+    }
+  }
+}

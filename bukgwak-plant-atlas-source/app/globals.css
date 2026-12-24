@@ -1,0 +1,26 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+@import "tailwindcss";
+
+@theme inline {
+  --color-burgundy: #7a2230;
+  --color-burgundy-dark: #611826;
+  --color-sky: #dcebf5;
+  --color-ink: #20272b;
+  --color-muted: #55616a;
+  --font-sans: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+:root { color-scheme: light; }
+body { margin: 0; background: #dcebf5; color: #20272b; font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #7a2230; outline-offset: 3px; }
+.scientific { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.card { background: #fff; border: 1px solid #cfdee7; border-radius: 1.4rem; }
+.prose-content { line-height: 1.8; overflow-wrap: anywhere; }
+.prose-content p + p, .prose-content ul + p, .prose-content p + ul { margin-top: 1rem; }
+.prose-content ul { list-style: disc; padding-left: 1.4rem; }
+.prose-content ol { list-style: decimal; padding-left: 1.4rem; }
+.prose-content a { color: #7a2230; text-decoration: underline; text-underline-offset: 2px; }
+.prose-content h2, .prose-content h3 { color: #611826; font-weight: 700; margin-top: 1.2rem; }

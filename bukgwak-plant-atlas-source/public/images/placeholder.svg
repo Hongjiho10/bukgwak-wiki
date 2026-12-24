@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="식물 사진 준비 중">
+  <rect width="800" height="600" fill="#dcebf5"/>
+  <circle cx="400" cy="264" r="132" fill="#f6fafc"/>
+  <path d="M402 372V246m0 78c-83-22-114-83-110-127 76 6 120 50 110 127Zm0-50c25-81 79-117 129-109-10 75-55 113-129 109Z" fill="none" stroke="#7a2230" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="486" text-anchor="middle" font-family="sans-serif" font-size="27" fill="#4d5a61">식물 사진 준비 중</text>
+</svg>
